@@ -5,4 +5,5 @@ public class Test {
     boolean no = false;
     char symmbol = 'a';
     boolean DontKnow = false;
+    int five = 5;
 }
