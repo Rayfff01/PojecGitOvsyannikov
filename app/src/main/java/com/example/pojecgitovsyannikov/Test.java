@@ -8,4 +8,5 @@ public class Test {
     boolean no = false;
     char symmbol = 'a';
     int zero = 0;
+    int six = 6;
 }
